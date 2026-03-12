@@ -1,0 +1,39 @@
+# Delphi compiled units
+*.dcu
+*.dcp
+*.bpl
+*.obj
+*.o
+
+# Delphi executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Delphi IDE files
+*.identcache
+*.local
+*.stat
+*.dsk
+*.~*
+__history/
+__recovery/
+
+# Delphi project backup files
+*.dproj.local
+*.groupproj.local
+
+# Resource compiled files (keep .res as it's part of the project)
+# *.res
+
+# Archives (third-party dependencies not part of the source)
+*.zip
+
+# Test corpus binaries
+ExeShield Corpus/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
